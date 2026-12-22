@@ -1,0 +1,497 @@
+{
+  "Version": "2019-10-30",
+  "StartAction": "Set Welcome Prompt",
+  "Metadata": {
+    "entryPointPosition": {
+      "x": -1288.8,
+      "y": -17.6
+    },
+    "ActionMetadata": {
+      "77226238-abd5-42cf-9e99-d031a49cc882": {
+        "position": {
+          "x": 274.4,
+          "y": -99.2
+        }
+      },
+      "cc003e2d-281b-4ce6-9dc8-bf2e48db653f": {
+        "position": {
+          "x": -175.2,
+          "y": 307.2
+        },
+        "parameters": {
+          "QueueId": {
+            "displayName": "Technical Support Queue"
+          }
+        },
+        "queue": {
+          "text": "Technical Support Queue"
+        }
+      },
+      "4ccacd51-d4fb-4624-a68b-092c766806cf": {
+        "position": {
+          "x": 1028,
+          "y": 35.2
+        }
+      },
+      "6d17fbf0-f4de-4c2a-97c8-55f1edfbbaee": {
+        "position": {
+          "x": -178.4,
+          "y": -85.6
+        },
+        "parameters": {
+          "QueueId": {
+            "displayName": "Customer Service Queue"
+          }
+        },
+        "queue": {
+          "text": "Customer Service Queue"
+        }
+      },
+      "72f85f7c-cca2-43d8-9759-c465b6a034e9": {
+        "position": {
+          "x": -156.8,
+          "y": 529.6
+        }
+      },
+      "b3377395-9ae6-4edd-8b49-a0ae68a2bc0a": {
+        "position": {
+          "x": -176.8,
+          "y": 109.6
+        },
+        "parameters": {
+          "QueueId": {
+            "displayName": "Sales Queue"
+          }
+        },
+        "queue": {
+          "text": "Sales Queue"
+        }
+      },
+      "Set Follow-up Prompt": {
+        "position": {
+          "x": -824.8,
+          "y": 144
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "Attributes": {
+            "CustomerID": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicParams": [
+          "CustomerID"
+        ]
+      },
+      "5f903ef3-53ea-4376-a154-5a7c0ec5a605": {
+        "position": {
+          "x": 572,
+          "y": 139.2
+        }
+      },
+      "Set Welcome Prompt": {
+        "position": {
+          "x": -1020.8,
+          "y": -68
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "99784c59-1d78-4128-b103-41855aea0d82": {
+        "position": {
+          "x": -516.8,
+          "y": -71.2
+        },
+        "parameters": {
+          "Text": {
+            "useDynamic": true
+          },
+          "LexV2Bot": {
+            "AliasArn": {
+              "displayName": "SupportBridgeConnectBot",
+              "useLexBotDropdown": true,
+              "lexV2BotName": "SupportBridgeBot"
+            }
+          },
+          "LexSessionAttributes": {
+            "CustomerID": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicMetadata": {
+          "CustomerID": true
+        },
+        "useLexBotDropdown": true,
+        "lexV2BotName": "SupportBridgeBot",
+        "lexV2BotAliasName": "SupportBridgeConnectBot",
+        "useDynamic": true,
+        "conditionMetadata": [
+          {
+            "id": "c9292181-fb12-4d72-9300-22fd1825ff0a",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "FallbackIntent"
+          },
+          {
+            "id": "d1f50317-ee4e-48af-baae-700289eb14ea",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "NewConnection"
+          },
+          {
+            "id": "4d95a59d-56b6-4d2e-a9ef-7eb8f4cefb3a",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "InternetDown"
+          },
+          {
+            "id": "bd9d2c1c-5fd5-48a7-b980-a6132840ff77",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "CheckInternetPlan"
+          },
+          {
+            "id": "e9d13bd5-b785-4be3-8f42-75350ff62fc5",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "BillingInquiry"
+          },
+          {
+            "id": "08c19fb2-39e7-4d6f-a963-b3efe8029160",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "SpeakToAgent"
+          },
+          {
+            "id": "b14173c9-403a-4e6f-b5d9-a2d4e17c8c9e",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "EndConversation"
+          },
+          {
+            "id": "720862e9-9816-4c75-b3e8-03f66ab27a0b",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "ContinueConversation"
+          },
+          {
+            "id": "4e8e3e72-857d-403f-91e7-b25f203f1b8e",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "TechnicalSupportAgent"
+          },
+          {
+            "id": "7f11149c-acd8-46ec-b33f-bc4fa56e4dbf",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "GeneralInquiry"
+          }
+        ]
+      }
+    },
+    "Annotations": [],
+    "name": "SupportBridge Inbound chat flow",
+    "description": "SupportBridge Inbound chat flow",
+    "type": "contactFlow",
+    "status": "PUBLISHED",
+    "hash": {}
+  },
+  "Actions": [
+    {
+      "Parameters": {},
+      "Identifier": "77226238-abd5-42cf-9e99-d031a49cc882",
+      "Type": "TransferContactToQueue",
+      "Transitions": {
+        "NextAction": "5f903ef3-53ea-4376-a154-5a7c0ec5a605",
+        "Errors": [
+          {
+            "NextAction": "5f903ef3-53ea-4376-a154-5a7c0ec5a605",
+            "ErrorType": "QueueAtCapacity"
+          },
+          {
+            "NextAction": "5f903ef3-53ea-4376-a154-5a7c0ec5a605",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "QueueId": "<TECHNICAL_SUPPORT_QUEUE_ARN>"
+      },
+      "Identifier": "cc003e2d-281b-4ce6-9dc8-bf2e48db653f",
+      "Type": "UpdateContactTargetQueue",
+      "Transitions": {
+        "NextAction": "77226238-abd5-42cf-9e99-d031a49cc882",
+        "Errors": [
+          {
+            "NextAction": "5f903ef3-53ea-4376-a154-5a7c0ec5a605",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "4ccacd51-d4fb-4624-a68b-092c766806cf",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {
+        "QueueId": "<CUSTOMER_SERVICE_QUEUE_ARN>"
+      },
+      "Identifier": "6d17fbf0-f4de-4c2a-97c8-55f1edfbbaee",
+      "Type": "UpdateContactTargetQueue",
+      "Transitions": {
+        "NextAction": "77226238-abd5-42cf-9e99-d031a49cc882",
+        "Errors": [
+          {
+            "NextAction": "5f903ef3-53ea-4376-a154-5a7c0ec5a605",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Is there anything else I can help you with today? You can ask another question, request an agent, or say goodbye."
+      },
+      "Identifier": "72f85f7c-cca2-43d8-9759-c465b6a034e9",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "99784c59-1d78-4128-b103-41855aea0d82",
+        "Errors": [
+          {
+            "NextAction": "5f903ef3-53ea-4376-a154-5a7c0ec5a605",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "QueueId": "<SALES_QUEUE_ARN>"
+      },
+      "Identifier": "b3377395-9ae6-4edd-8b49-a0ae68a2bc0a",
+      "Type": "UpdateContactTargetQueue",
+      "Transitions": {
+        "NextAction": "77226238-abd5-42cf-9e99-d031a49cc882",
+        "Errors": [
+          {
+            "NextAction": "5f903ef3-53ea-4376-a154-5a7c0ec5a605",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "BotPrompt": "What else can I help you with today?",
+          "CustomerID": "$.Lex.SessionAttributes.CustomerID"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Set Follow-up Prompt",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "99784c59-1d78-4128-b103-41855aea0d82",
+        "Errors": [
+          {
+            "NextAction": "5f903ef3-53ea-4376-a154-5a7c0ec5a605",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Sorry an error occured, Please contact us later."
+      },
+      "Identifier": "5f903ef3-53ea-4376-a154-5a7c0ec5a605",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "4ccacd51-d4fb-4624-a68b-092c766806cf",
+        "Errors": [
+          {
+            "NextAction": "4ccacd51-d4fb-4624-a68b-092c766806cf",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "BotPrompt": "Welcome to SupportBridge Internet Services! How can I help you today?",
+          "CustomerID": "UNKNOWN"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Set Welcome Prompt",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "99784c59-1d78-4128-b103-41855aea0d82",
+        "Errors": [
+          {
+            "NextAction": "5f903ef3-53ea-4376-a154-5a7c0ec5a605",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Text": "$.Attributes.BotPrompt",
+        "LexV2Bot": {
+          "AliasArn": "<LEX_BOT_ALIAS_ARN>"
+        },
+        "LexSessionAttributes": {
+          "CustomerID": "$.Attributes.CustomerID"
+        }
+      },
+      "Identifier": "99784c59-1d78-4128-b103-41855aea0d82",
+      "Type": "ConnectParticipantWithLexBot",
+      "Transitions": {
+        "NextAction": "5f903ef3-53ea-4376-a154-5a7c0ec5a605",
+        "Conditions": [
+          {
+            "NextAction": "6d17fbf0-f4de-4c2a-97c8-55f1edfbbaee",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "FallbackIntent"
+              ]
+            }
+          },
+          {
+            "NextAction": "b3377395-9ae6-4edd-8b49-a0ae68a2bc0a",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "NewConnection"
+              ]
+            }
+          },
+          {
+            "NextAction": "Set Follow-up Prompt",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "InternetDown"
+              ]
+            }
+          },
+          {
+            "NextAction": "Set Follow-up Prompt",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "CheckInternetPlan"
+              ]
+            }
+          },
+          {
+            "NextAction": "Set Follow-up Prompt",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "BillingInquiry"
+              ]
+            }
+          },
+          {
+            "NextAction": "6d17fbf0-f4de-4c2a-97c8-55f1edfbbaee",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "SpeakToAgent"
+              ]
+            }
+          },
+          {
+            "NextAction": "4ccacd51-d4fb-4624-a68b-092c766806cf",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "EndConversation"
+              ]
+            }
+          },
+          {
+            "NextAction": "Set Follow-up Prompt",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ContinueConversation"
+              ]
+            }
+          },
+          {
+            "NextAction": "cc003e2d-281b-4ce6-9dc8-bf2e48db653f",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "TechnicalSupportAgent"
+              ]
+            }
+          },
+          {
+            "NextAction": "Set Follow-up Prompt",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "GeneralInquiry"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "5f903ef3-53ea-4376-a154-5a7c0ec5a605",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "5f903ef3-53ea-4376-a154-5a7c0ec5a605",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    }
+  ]
+}
