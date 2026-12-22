@@ -199,7 +199,7 @@ The screenshots below show a successful customer chat test. Lex recognizes the n
 
 | New connection request | Successful Sales agent transfer |
 | :---: | :---: |
-| ![Lex recognizes a new connection request](docs/screenshots/new-connection.webp) | ![Sales agent joins the chat](docs/screenshots/sales-agent-transfer.webp) |
+| ![New connection](docs/screenshots/NewConnection%201.png) | ![Sales transfer](docs/screenshots/Sales%20Transfer.png) |
 
 The intermediate customer phone-number collection screenshot is intentionally omitted for privacy.
 
