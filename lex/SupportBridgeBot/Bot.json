@@ -1,0 +1,1 @@
+{"name":"SupportBridgeBot","version":"11","description":"Integrated Bedrock RAG with Guardrail Version 2, contextual grounding, relevance validation, and GeneralInquiry intent.","identifier":"WRVB44UESG","errorLogSettings":{"enabled":false},"dataPrivacy":{"childDirected":false},"idleSessionTTLInSeconds":300}
