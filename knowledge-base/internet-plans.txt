@@ -1,0 +1,6 @@
+SupportBridge Internet Services — Internet plans
+Fictional demo policy.
+Basic: 100 Mbps download, $39.99 per month.
+Premium: 500 Mbps download, $59.99 per month.
+Ultra: 1 Gbps download, $79.99 per month.
+All plans include unlimited data and 24/7 technical support. Speeds are advertised maximums; actual speeds vary. Availability depends on service address. Contact Sales for eligibility and upgrades.

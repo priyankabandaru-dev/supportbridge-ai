@@ -1,0 +1,3 @@
+SupportBridge Internet Services — Troubleshooting guide
+Fictional demo policy.
+If internet stops working, check power and cable connections. Unplug the router and modem from power, wait 30 seconds, reconnect the modem first and wait until it is online, then reconnect the router. Allow several minutes for service to restore. Do not press the factory reset button unless instructed by Technical Support. Test another device and, if possible, a wired connection. For slow Wi-Fi, move closer to the router and reduce interference. Check the outage lookup service for current local outages. If the problem persists, request Technical Support. Do not promise a restoration time without current outage data.

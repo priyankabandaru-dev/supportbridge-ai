@@ -1,0 +1,3 @@
+SupportBridge Internet Services — Billing policy
+Fictional demo policy.
+Customers are billed monthly. The due date and outstanding balance depend on the individual account. Customers can pay through the customer portal or contact Customer Service for payment assistance. Late fees, if applicable, must be confirmed by Customer Service; do not invent a fee. For account-specific balances or due dates, use the account lookup service rather than this document. Billing disputes should be referred to Customer Service.
