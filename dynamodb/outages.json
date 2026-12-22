@@ -1,0 +1,17 @@
+[
+  {
+    "city": "Cary",
+    "outageStatus": "Active",
+    "estimatedResolution": "6:00 PM"
+  },
+  {
+    "city": "Holly Springs",
+    "outageStatus": "No Outage",
+    "estimatedResolution": "N/A"
+  },
+  {
+    "city": "Apex",
+    "outageStatus": "Resolved",
+    "estimatedResolution": "N/A"
+  }
+]

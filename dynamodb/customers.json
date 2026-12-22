@@ -1,0 +1,26 @@
+[
+  {
+    "CustomerID": "CUST001",
+    "firstName": "Alex",
+    "lastName": "Morgan",
+    "phoneNumber": "9195550101",
+    "planName": "Ultra",
+    "city": "Cary"
+  },
+  {
+    "CustomerID": "CUST002",
+    "firstName": "Jordan",
+    "lastName": "Taylor",
+    "phoneNumber": "9195550102",
+    "planName": "Premium",
+    "city": "Holly Springs"
+  },
+  {
+    "CustomerID": "CUST003",
+    "firstName": "Casey",
+    "lastName": "Reed",
+    "phoneNumber": "9195550103",
+    "planName": "Basic",
+    "city": "Apex"
+  }
+]

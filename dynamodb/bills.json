@@ -1,0 +1,26 @@
+[
+  {
+    "CustomerID": "CUST001",
+    "billAmount": 79.99,
+    "dueDate": "2026-12-15",
+    "paymentStatus": "Unpaid",
+    "outstandingBalance": 79.99,
+    "billingMonth": "2026-12"
+  },
+  {
+    "CustomerID": "CUST002",
+    "billAmount": 59.99,
+    "dueDate": "2026-12-20",
+    "paymentStatus": "Paid",
+    "outstandingBalance": 0,
+    "billingMonth": "2026-12"
+  },
+  {
+    "CustomerID": "CUST003",
+    "billAmount": 39.99,
+    "dueDate": "2026-12-05",
+    "paymentStatus": "Overdue",
+    "outstandingBalance": 39.99,
+    "billingMonth": "2026-12"
+  }
+]
