@@ -160,7 +160,7 @@ The following are representative demo conversations using fictional data. Wordin
 | Customer | CUST001 |
 | Bot | Your current internet plan is Ultra. |
 | Bot | Is there anything else I can help you with today? |
-| Customer | What is my outstanding balance? |
+| Customer | I want to check my bill? |
 | Bot | Retrieves the bill and payment status for the same customer. |
 
 The bot reuses the Customer ID from the session rather than requesting it again.
